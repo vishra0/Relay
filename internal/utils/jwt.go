@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/golang-jwt/jwt/v5"
-	"github.com/joefazee/learning-go-shop/internal/config"
+	"github.com/vishra0/relay/internal/config"
 )
 
 // Claims contains the data for the user
